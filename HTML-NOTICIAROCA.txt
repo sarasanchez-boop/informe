@@ -1,0 +1,55 @@
+<h4>17/04/2026</h4>
+<style>
+body {
+background-color:#F5DCEE;
+}
+
+</style>
+
+<h1>FAMOSO "DWAYNE JHONSON" MUERE EN UN ACCIDENTE AUTOMOVILISTICO</h1>
+<style>
+h1 {
+color:black;
+font-size:50px;
+font-family:Times New Roman;
+background-color:white;
+text-align:center;
+}
+</style>
+
+<p> El mundo del entretenimiento se detuvo en seco la tarde de ayer tras confirmarse la noticia que nadie quería creer. Dwayne Johnson, conocido globalmente como "La Roca", falleció en un trágico accidente automovilístico mientras se desplazaba por las colinas de Los Ángeles. La figura que parecía invencible, el hombre cuya disciplina y carisma definieron una era en el cine de acción y el deporte, dejó un vacío imposible de llenar tras el choque que, según los informes, terminó con su vida de manera instantánea.</p>
+
+<style>
+p{
+font-size:20px;
+line-height:1.6;
+text-align:Times new roman;
+background-color:white;
+text-align:auto;
+}
+</style>
+
+<img class="foto" src=https://www.prensalibre.com/wp-content/uploads/2024/01/la-roca-02.png?quality=52>
+<style>
+img {
+width:500px;
+height:300px;
+display:block;
+margin:auto;
+}
+</style>
+
+<p>La noticia del fatal impacto ha generado una marea de incredulidad y dolor que se extiende desde los sets de filmación en Hollywood hasta los cuadriláteros de la WWE, donde su leyenda comenzó. Testigos en el lugar del siniestro describen una escena devastadora que contrasta cruelmente con la vitalidad y fuerza que siempre caracterizaron a Johnson, dejando a sus colegas y seguidores sumidos en un silencio absoluto. Mientras las autoridades terminan de procesar los peritajes en la escena, el mundo entero comienza a rendir homenaje a un hombre que, más allá de sus músculos y su éxito en taquilla, se había convertido en un símbolo global de superación y carisma inigualable."Los primeros informes periciales detallan que el siniestro ocurrió en una sección sinuosa de la carretera, donde el vehículo de alta gama perdió tracción debido a una falla mecánica aún bajo investigación, colisionando violentamente contra un muro de contención antes de quedar reducido a escombros. La magnitud del impacto fue tal que los equipos de emergencia, a pesar de su rápida llegada al lugar, no pudieron realizar maniobras de rescate efectivas, confirmando el deceso del actor en el sitio. La escena, custodiada por un fuerte despliegue policial, se llenó rápidamente de flores y velas colocadas por seguidores que se acercaron incrédulos, mientras el humo negro que emanaba de los restos del auto parecía simbolizar el fin de una era para la industria del cine de acción."</p>
+
+<style>
+p{
+font-size:20px;
+line-height:1.6;
+text-align:Times new roman;
+background-color:white;
+text-align:auto;
+}
+</style>
+
+
+<p>AUTOR: Sara Isabella Sanchez Sanchez</p>
